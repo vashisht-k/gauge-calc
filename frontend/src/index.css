@@ -93,9 +93,7 @@
 
 /* Paper always uses ink colours, regardless of the screen theme. */
 @media print {
-  :root,
-  :root[data-theme='dark'],
-  :root:not([data-theme='light']) {
+  :root:has(.results) {
     --bg: #fff;
     --surface: #fff;
     --line: #bbb;

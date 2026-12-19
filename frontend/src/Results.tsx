@@ -256,7 +256,7 @@ export function ReadyScreen({ recalculation, results, download }: {
         <section className="updated">
           <div className="updated-intro">
             <h2>Updated in your PDF</h2>
-            <p><span className="screen-only">New numbers are printed in red over the old ones.</span><span className="print-only">New numbers are bold and underlined.</span>{sameSummary}</p>
+            <p><span className="screen-only">New numbers are printed in red over the old ones.</span><span className="print-only">New numbers in this table are bold and underlined. In your PDF they are red.</span>{sameSummary}</p>
           </div>
           <div className="columns">
             {[left, right].filter(column => column.length).map((column, index) => (
